@@ -1,0 +1,13 @@
+{
+  "name": "skanna",
+  "owner": {
+    "name": "proluct"
+  },
+  "plugins": [
+    {
+      "name": "skanna",
+      "source": "./",
+      "description": "Security-scan a Claude Code skill, plugin, or MCP server before installing it. SAFE / CAUTION / DANGEROUS verdict with file:line findings. Read-only, never executes the target."
+    }
+  ]
+}
