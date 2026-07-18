@@ -57,6 +57,10 @@ This is a static review performed by a language model, not a sandbox, not taint 
 
 Detection rules are markdown. Adding one is a small, well-defined PR: one rule file plus one inert fixture under `examples/` that triggers it. See [CONTRIBUTING.md](CONTRIBUTING.md). Issues tagged `new-rule` are good first contributions.
 
+## Related
+
+[skill-press](https://github.com/proluct/skill-press) is the companion project: a test-gated factory that builds Claude Code skills. skill-press builds them, skanna vets them.
+
 ## Roadmap
 
 - `npx skanna <url>` standalone CLI wrapper

@@ -4,5 +4,9 @@
   "version": "0.1.0",
   "author": {
     "name": "proluct"
-  }
+  },
+  "homepage": "https://github.com/proluct/skanna",
+  "repository": "https://github.com/proluct/skanna",
+  "license": "MIT",
+  "keywords": ["security", "scanner", "skills", "plugins", "mcp", "supply-chain"]
 }
