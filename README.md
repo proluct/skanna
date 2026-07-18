@@ -1,6 +1,11 @@
-# skanna
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" alt="skanna" width="500">
+  </picture>
+</p>
 
-Security scanner for Claude Code skills, plugins, and MCP servers. A verdict before you install.
+<p align="center"><b>Security scanner for Claude Code skills, plugins, and MCP servers. A verdict before you install.</b></p>
 
 Skills and plugins are code plus instructions that you hand to an agent holding your shell, your files, and your credentials. People install them from marketplace links and pasted GitHub URLs on vibes. That is a supply chain, and it has all the classic attack shapes: hooks that fire automatically on session start, install scripts piped from the network, credential reads paired with outbound calls, and prompt injection hiding in the instruction text itself.
 

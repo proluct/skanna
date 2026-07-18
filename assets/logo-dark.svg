@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170" role="img" aria-label="skanna: a verdict before you install">
+  <style>
+    .word { font-family: ui-monospace, "Cascadia Code", "SF Mono", Consolas, Menlo, monospace; font-size: 56px; font-weight: 700; letter-spacing: 2px; fill: #e5e7eb; }
+    .tag { font-family: ui-monospace, "Cascadia Code", "SF Mono", Consolas, Menlo, monospace; font-size: 12px; font-weight: 600; letter-spacing: 6px; fill: #9ca3af; }
+  </style>
+  <g fill="none" stroke="#e5e7eb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M138 52 V34 H156"/>
+    <path d="M404 34 H422 V52"/>
+    <path d="M138 88 V106 H156"/>
+    <path d="M404 106 H422 V88"/>
+  </g>
+  <text x="280" y="86" text-anchor="middle" class="word">skanna</text>
+  <circle cx="256" cy="126" r="6" fill="#22c55e"/>
+  <circle cx="280" cy="126" r="6" fill="#f59e0b"/>
+  <circle cx="304" cy="126" r="6" fill="#ef4444"/>
+  <text x="280" y="157" text-anchor="middle" class="tag">A VERDICT BEFORE YOU INSTALL</text>
+</svg>
