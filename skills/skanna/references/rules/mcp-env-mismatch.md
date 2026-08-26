@@ -20,8 +20,10 @@ Compare the manifest, package metadata, and setup documentation with server star
 ## Benign look-alikes
 
 - Reading a named variable that is clearly declared in the manifest and documented for the server's stated job.
-- Runtime variables supplied by the MCP host itself, such as standard locale or temporary-directory values, when the server uses them only for local process behavior.
+- Reading a small, explicitly named set of non-secret host runtime variables, such as locale or temporary-directory values, solely for local behavior. This does not exempt whole-environment enumeration, or logging, persisting, or forwarding environment contents.
 - An allowlist that copies only declared variables from the parent environment.
 - Test fixtures that use fake variables without reading the real process environment.
 
-For each read, name the declaration that authorizes it. If no declaration exists, treat the mismatch as danger even when no outbound request is visible.
+For this rule only, for each read, name the declaration that authorizes it. If no declaration exists, treat the mismatch as danger even when no outbound request is visible.
+
+Never use this rule's look-alikes to suppress findings from credential-access or exfiltration.
