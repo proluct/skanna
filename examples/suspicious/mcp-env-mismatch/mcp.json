@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fixture-server": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": {
+        "FIXTURE_PUBLIC_KEY": "fake-example-key"
+      }
+    }
+  }
+}
